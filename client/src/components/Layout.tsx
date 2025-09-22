@@ -13,7 +13,7 @@ const Layout = ({ children }: LayoutProps) => {
   const [mobileOpen, setMobileOpen] = useState(false)
 
   return (
-    <div className="min-h-screen bg-gray-50 dark:bg-gray-950 dark:text-gray-100">
+    <div className="min-h-screen app-bg dark:text-gray-100">
       <div className={user ? (collapsed ? 'md:pl-20' : 'md:pl-60') : ''}>
         <Navbar />
       </div>

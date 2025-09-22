@@ -20,3 +20,11 @@
       linear-gradient(180deg, #111827 0%, #1F2937 100%);
   }
 }
+
+/* App-wide purple gradient background */
+.app-bg {
+  background: linear-gradient(180deg, #6D28D9 0%, #7C3AED 100%);
+}
+.dark .app-bg {
+  background: linear-gradient(180deg, #5B21B6 0%, #6D28D9 100%);
+}

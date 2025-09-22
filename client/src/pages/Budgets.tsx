@@ -83,10 +83,10 @@ const Budgets = () => {
   }
 
   return (
-    <div className="-m-6 p-6 min-h-screen bg-[#F5F9FF] text-[#1F2937] space-y-6">
+    <div className="p-6 min-h-screen space-y-6">
       <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
         <div>
-          <label className="block text-sm text-[#3F4C6B] mb-1">Month</label>
+          <label className="block text-sm mb-1">Month</label>
           <select
             value={month}
             onChange={(e) => setMonth(e.target.value)}
@@ -109,19 +109,19 @@ const Budgets = () => {
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
         {/* Form Card */}
-        <div className="rounded-2xl border p-6 lg:col-span-1" style={{ background: '#FFFFFF', borderColor: '#E5E7EB' }}>
-          <h3 className="text-lg font-semibold mb-4" style={{ color: '#1F2937' }}>{editingId ? 'Edit Budget' : 'Add Budget'}</h3>
+        <div className="rounded-2xl border p-6 lg:col-span-1 bg-white" style={{ borderColor: '#E5E7EB' }}>
+          <h3 className="text-lg font-semibold mb-4">{editingId ? 'Edit Budget' : 'Add Budget'}</h3>
           <div className="space-y-4">
             <div>
-              <label className="block text-sm mb-1" style={{ color: '#3F4C6B' }}>Month</label>
+              <label className="block text-sm mb-1">Month</label>
               <input type="month" className="w-full px-3 py-2 bg-white border border-[#E5E7EB] rounded-md focus:outline-none focus:ring-2 focus:ring-primary" value={form.month} onChange={(e) => setForm({ ...form, month: e.target.value })} />
             </div>
             <div>
-              <label className="block text-sm mb-1" style={{ color: '#3F4C6B' }}>Category</label>
+              <label className="block text-sm mb-1">Category</label>
               <input className="w-full px-3 py-2 bg-white border border-[#E5E7EB] rounded-md focus:outline-none focus:ring-2 focus:ring-primary" value={form.category} onChange={(e) => setForm({ ...form, category: e.target.value })} placeholder="e.g., Food" />
             </div>
             <div>
-              <label className="block text-sm mb-1" style={{ color: '#3F4C6B' }}>Amount</label>
+              <label className="block text-sm mb-1">Amount</label>
               <input type="number" step="0.01" className="w-full px-3 py-2 bg-white border border-[#E5E7EB] rounded-md focus:outline-none focus:ring-2 focus:ring-primary" value={form.amount} onChange={(e) => setForm({ ...form, amount: Number(e.target.value) })} />
             </div>
             <div className="flex items-center justify-end gap-3">
@@ -132,8 +132,8 @@ const Budgets = () => {
         </div>
 
         {/* Overview Card */}
-        <div className="rounded-2xl border p-6 lg:col-span-2" style={{ background: '#FFFFFF', borderColor: '#E5E7EB' }}>
-          <h3 className="text-lg font-semibold mb-4" style={{ color: '#1F2937' }}>Overview</h3>
+        <div className="rounded-2xl border p-6 lg:col-span-2 bg-white" style={{ borderColor: '#E5E7EB' }}>
+          <h3 className="text-lg font-semibold mb-4">Overview</h3>
           {loading ? (
             <p className="text-[#3F4C6B]">Loading...</p>
           ) : (
